@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Amigos</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#96D9FF;
+    }
+
+    header{
+      background:#F9FF68;
+      padding:15px 30px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    header h1{
+      color:#FF0004;
+      font-size:32px;
+    }
+
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:20px;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:#FF0004;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#b30000;
+    }
+
+    .titulo{
+      text-align:center;
+      color:#ff0000;
+      margin:40px 0;
+      font-size:45px;
+    }
+
+    .contenedor{
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      flex-wrap:wrap;
+      padding:20px;
+    }
+
+    .carta{
+      width:300px;
+      background:#ffe165;
+      border:8px solid #f5c400;
+      border-radius:20px;
+      padding:15px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.3);
+      transition:0.3s;
+    }
+
+    .carta:hover{
+      transform:scale(1.05);
+    }
+
+    .nombre{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:15px;
+      color:#d40000;
+    }
+
+    .nombre h2{
+      font-size:28px;
+    }
+
+    .tipo{
+      background:#ff0000;
+      color:white;
+      padding:5px 10px;
+      border-radius:10px;
+      font-size:14px;
+    }
+
+    .foto{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+      border-radius:10px;
+      border:4px solid white;
+      margin-bottom:15px;
+    }
+
+    .descripcion{
+      background:white;
+      padding:15px;
+      border-radius:10px;
+      font-size:16px;
+      line-height:1.5;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Mi experiencia en TICs</h1>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="mis amigos.html">Amigos</a></li>
+        <li><a href="recuerdos.html">Recuerdos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <h1 class="titulo">Mis perras y yo</h1>
+
+  <div class="contenedor">
+
+    <div class="carta">
+
+      <div class="nombre">
+        <h2>JAROCHOSUN</h2>
+        <span class="tipo">Leal</span>
+      </div>
+
+      <img src="yio.jfif" alt="Amigo 1" class="foto">
+
+      <div class="descripcion">descripcion que van a poner diego y choko</div>
+
+    </div>
+
+    <div class="carta">
+
+      <div class="nombre">
+        <h2>DIEGO&quot;EL MAISTRO&quot;</h2>
+        <span class="tipo">Divertido</span>
+      </div>
+      <img src="e742db1f-dfb4-4b2c-bb53-e552fda8b837.jfif" alt="Amigo 2" class="foto">
+
+      <div class="descripcion">el dt no juega el maistro el que muestra catedra todo wey</div>
+
+    </div>
+
+    <div class="carta">
+
+      <div class="nombre">
+        <h2>EL CHOKO</h2>
+        <span class="tipo">Inteligente</span>
+      </div>
+
+      <img src="choko.jfif" alt="Amigo 3" class="foto">
+
+      <div class="descripcion">wl choko no se sabe si es nahual por que es una perra en la cama</div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
